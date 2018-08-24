@@ -7,9 +7,8 @@ En este conjuntos de datos se observan las casas vendida por una firma inmobilia
 ### 1.2  ¿Cuál es el precio de venta más alto? ¿Cuál es el precio de venta más bajo?
 ### 1.3  Elabore una distribución de frecuencias acumulativas. 
 1.3.1 ¿Cuántas casas se vendieron en menos de $200 000? 
-1.3.2 Calcule el porcentaje de ca0 000. 
-1.3.3 ¿Qué porcentaje de casas se vendió en menosas que se vendieron en más de $220 000. 
-1.3.3 ¿Qué porcentaje de casas se vendió en menos de $125 000?
+1.3.2 ¿Qué porcentaje de casas se vendió en menos que se vendieron en más de $200 000.  
+1.3.4 ¿Qué porcentaje de casas se vendió en menos de $125 000?
 
 
 ## 2. Acceda a la fuente de datos : "Datos Beisball"
